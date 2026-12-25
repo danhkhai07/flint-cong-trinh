@@ -6,6 +6,8 @@ Backend **Go**, giao diện **TypeScript** (React), chia theo nghiệp vụ (**D
 
 Demo: https://flint-cong-trinh.pages.dev
 
+![Trang Hôm nay](docs/hom-nay.webp)
+
 ## Chạy
 
 Cần Go 1.26 và Node 22 để build. Máy chủ của khách chỉ cần một file `bin/flint`, giao diện nằm sẵn bên trong.
