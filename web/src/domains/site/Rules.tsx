@@ -1,0 +1,15 @@
+// The part of the settings that belongs to the building sites.
+import { Icon } from '../../kit/icons';
+import { Field } from '../../kit/ui';
+import type { PaperKind, Site } from '../../shared/types.gen';
+import { Section, Words, type SectionBase } from '../access/Section';
+
+function Kinds({ label, value, onChange }: { label: string; value: PaperKind[]; onChange: (v: PaperKind[]) => void }) {
+  const put = (i: number, part: Partial<PaperKind>) => onChange(value.map((k, j) => j === i ? { ...k, ...part } : k));
+  return <div className="field wide"><span>{label}</span><ul className="kind-list">{value.map((k, i) => <li key={k.id || i}><input value={k.label} maxLength={60} aria-label={label} onChange={(e) => put(i, { label: e.target.value })} /><label className="check"><input type="checkbox" checked={k.required} onChange={(e) => put(i, { required: e.target.checked })} />Bắt buộc</label><button type="button" className="icon-btn" aria-label={'Bỏ ' + k.label} onClick={() => onChange(value.filter((_, j) => j !== i))}><Icon name="close" size={16} /></button></li>)}</ul><div><button type="button" className="button compact" onClick={() => onChange([...value, { id: '', label: '', required: true }])}><Icon name="plus" size={16} />Thêm loại giấy</button></div></div>;
+}
+export default function Rules(common: SectionBase) {
+  return <><Section title="Giấy tờ phải có" keys={['site']} {...common}>{(f, set) => { const put = (part: Partial<Site>) => set('site', { ...f.site, ...part }); return <><Kinds label="Của người" value={f.site.personPapers} onChange={(personPapers) => put({ personPapers })} /><Kinds label="Của máy" value={f.site.machinePapers} onChange={(machinePapers) => put({ machinePapers })} /><Field label="Nhắc trước khi hết hạn (ngày)"><input type="number" min="0" max="365" value={f.site.warnDays} onChange={(e) => put({ warnDays: Number(e.target.value) })} /></Field></>; }}</Section>
+    <Section title="Công trường" keys={['site']} {...common}>{(f, set) => { const put = (part: Partial<Site>) => set('site', { ...f.site, ...part }); return <><Field label="Số giờ một ngày công"><input type="number" min="1" max="24" step="0.5" value={f.site.dayHours} onChange={(e) => put({ dayHours: Number(e.target.value) })} /></Field><Field label="Coi là chậm khi kém kế hoạch (%)"><input type="number" min="0" max="100" value={f.site.slack} onChange={(e) => put({ slack: Number(e.target.value) })} /></Field>
+      <Words label="Mục kiểm tra máy đầu ngày" value={f.site.checklist} onChange={(checklist) => put({ checklist })} /><Words label="Nội dung họp đầu giờ" value={f.site.topics} onChange={(topics) => put({ topics })} /><Words label="Loại mối nguy" value={f.site.hazards} onChange={(hazards) => put({ hazards })} /><Words label="Nghề" value={f.site.trades} onChange={(trades) => put({ trades })} /><Words label="Đơn vị khối lượng" value={f.site.units} onChange={(units) => put({ units })} /><Words label="Thời tiết" value={f.site.weathers} onChange={(weathers) => put({ weathers })} /></>; }}</Section></>;
+}

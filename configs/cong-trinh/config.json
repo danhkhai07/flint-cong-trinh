@@ -1,0 +1,20 @@
+{
+  "modules": ["congtrinh"],
+  "brand": { "name": "Flint Công trình", "tagline": "Công trường, máy móc, an toàn và nhật ký thi công", "accent": "#0b6475", "logo": "/flint.svg" },
+  "layout": "side",
+  "company": {
+    "name": "Công ty Xây dựng Flint Demo",
+    "address": "215 Quốc lộ 13, Hiệp Bình Phước, Thủ Đức, TP.HCM",
+    "phone": "0900 000 000",
+    "taxCode": "0300000000",
+    "bank": ""
+  },
+  "labels": {},
+  "currency": { "code": "VND", "symbol": "₫", "decimals": 0 },
+  "utcOffsetMinutes": 420,
+  "demo": {
+    "enabled": true,
+    "seed": "demo.json",
+    "users": [["giamdoc", "Trần Quốc Việt", "owner"], ["chihuy", "Nguyễn Hữu Phước", "manager"], ["antoan", "Lê Thị Thanh Hà", "safety"], ["thietbi", "Đặng Minh Khoa", "machine"], ["laimay", "Phạm Văn Tài", "operator"]]
+  }
+}

@@ -1,0 +1,1373 @@
+{
+ "site": {
+  "sites": [
+   {
+    "key": "song-xanh",
+    "name": "Chung cư Sông Xanh, 18 tầng",
+    "kind": "tower",
+    "address": "Đường số 7, Thủ Đức, TP.HCM",
+    "client": "Địa ốc Sông Xanh",
+    "start": 320,
+    "due": 210,
+    "manager": "phuoc",
+    "works": [
+     {
+      "name": "Cọc khoan nhồi D800",
+      "unit": "cọc",
+      "planned": 186,
+      "weight": 15,
+      "done": 100,
+      "live": false
+     },
+     {
+      "name": "Móng và tầng hầm",
+      "unit": "m³",
+      "planned": 4200,
+      "weight": 20,
+      "done": 100,
+      "live": false
+     },
+     {
+      "name": "Bê tông thân nhà",
+      "unit": "m³",
+      "planned": 9800,
+      "weight": 35,
+      "done": 64,
+      "live": true
+     },
+     {
+      "name": "Xây tường",
+      "unit": "m²",
+      "planned": 21500,
+      "weight": 15,
+      "done": 31,
+      "live": true
+     },
+     {
+      "name": "Điện nước âm tường",
+      "unit": "tầng",
+      "planned": 18,
+      "weight": 15,
+      "done": 28,
+      "live": true
+     }
+    ],
+    "log": [
+     {
+      "body": "Đổ bê tông sàn tầng 12, khu A. Bơm từ 8 giờ đến 14 giờ, bảo dưỡng ngay sau khi se mặt.",
+      "photo": "do-be-tong",
+      "trouble": ""
+     },
+     {
+      "body": "Buộc thép sàn tầng 13, nghiệm thu thép khu B.",
+      "photo": "buoc-thep",
+      "trouble": ""
+     },
+     {
+      "body": "Lắp cốp pha cột tầng 13. Xây tường ngăn tầng 7.",
+      "photo": "cop-pha",
+      "trouble": ""
+     },
+     {
+      "body": "Xây tường tầng 8, đi ống điện âm tường tầng 5.",
+      "photo": "",
+      "trouble": "Thiếu gạch buổi chiều, chờ xe đến 15 giờ."
+     },
+     {
+      "body": "Tháo cốp pha sàn tầng 11, chuyển vật tư lên tầng 13.",
+      "photo": "",
+      "trouble": ""
+     }
+    ],
+    "rain": [
+     9,
+     20
+    ]
+   },
+   {
+    "key": "an-phu",
+    "name": "Tầng hầm trung tâm An Phú",
+    "kind": "pit",
+    "address": "Đại lộ Đông Tây, TP.HCM",
+    "client": "Thương mại An Phú",
+    "start": 140,
+    "due": 75,
+    "manager": "binh",
+    "works": [
+     {
+      "name": "Tường vây",
+      "unit": "m²",
+      "planned": 6800,
+      "weight": 35,
+      "done": 100,
+      "live": false
+     },
+     {
+      "name": "Đào đất hố móng",
+      "unit": "m³",
+      "planned": 48000,
+      "weight": 35,
+      "done": 52,
+      "live": true
+     },
+     {
+      "name": "Văng chống, kingpost",
+      "unit": "tấn",
+      "planned": 420,
+      "weight": 15,
+      "done": 46,
+      "live": true
+     },
+     {
+      "name": "Bê tông đáy",
+      "unit": "m³",
+      "planned": 3600,
+      "weight": 15,
+      "done": 0,
+      "live": false
+     }
+    ],
+    "log": [
+     {
+      "body": "Đào đất lớp 3, vận chuyển ra bãi. Đo quan trắc tường vây buổi sáng, trong ngưỡng cho phép.",
+      "photo": "dao-mong",
+      "trouble": ""
+     },
+     {
+      "body": "Lắp văng chống tầng 2, trục 4 đến 7. Tiếp tục đào phía đông.",
+      "photo": "dao-mong",
+      "trouble": "Nước ngầm lên nhanh, thêm hai bơm."
+     },
+     {
+      "body": "Đào đất phía tây, đục đầu tường vây.",
+      "photo": "",
+      "trouble": ""
+     }
+    ],
+    "rain": [
+     4,
+     9,
+     20,
+     21
+    ]
+   },
+   {
+    "key": "rach-dua",
+    "name": "Cầu Rạch Dừa",
+    "kind": "bridge",
+    "address": "Xã Tân Hưng, Long An",
+    "client": "Ban quản lý dự án giao thông",
+    "start": 210,
+    "due": 160,
+    "manager": "son",
+    "works": [
+     {
+      "name": "Cọc khoan nhồi trụ, mố",
+      "unit": "cọc",
+      "planned": 48,
+      "weight": 30,
+      "done": 100,
+      "live": false
+     },
+     {
+      "name": "Bệ và thân trụ",
+      "unit": "m³",
+      "planned": 1450,
+      "weight": 25,
+      "done": 82,
+      "live": true
+     },
+     {
+      "name": "Dầm bê tông dự ứng lực",
+      "unit": "cái",
+      "planned": 35,
+      "weight": 30,
+      "done": 34,
+      "live": true
+     },
+     {
+      "name": "Đường dẫn hai đầu cầu",
+      "unit": "m",
+      "planned": 420,
+      "weight": 15,
+      "done": 20,
+      "live": true
+     }
+    ],
+    "log": [
+     {
+      "body": "Đổ thân trụ T4, bảo dưỡng trụ T3.",
+      "photo": "cop-pha",
+      "trouble": ""
+     },
+     {
+      "body": "Lao dầm nhịp 2, phiến số 3 và 4.",
+      "photo": "",
+      "trouble": ""
+     },
+     {
+      "body": "Đắp đất đường dẫn đầu cầu phía bắc, lu lèn lớp 2.",
+      "photo": "",
+      "trouble": ""
+     },
+     {
+      "body": "Buộc thép xà mũ trụ T4.",
+      "photo": "buoc-thep",
+      "trouble": ""
+     }
+    ],
+    "rain": [
+     9,
+     21
+    ]
+   },
+   {
+    "key": "phu-an",
+    "name": "Nhà xưởng Phú An 2",
+    "kind": "factory",
+    "address": "Khu công nghiệp Phú An, Bình Dương",
+    "client": "Bao bì Phú An",
+    "start": 95,
+    "due": 48,
+    "manager": "dat",
+    "works": [
+     {
+      "name": "Móng, đà kiềng",
+      "unit": "m³",
+      "planned": 980,
+      "weight": 25,
+      "done": 100,
+      "live": false
+     },
+     {
+      "name": "Khung thép",
+      "unit": "tấn",
+      "planned": 340,
+      "weight": 35,
+      "done": 88,
+      "live": true
+     },
+     {
+      "name": "Lợp mái, vách tôn",
+      "unit": "m²",
+      "planned": 12400,
+      "weight": 20,
+      "done": 56,
+      "live": true
+     },
+     {
+      "name": "Nền bê tông",
+      "unit": "m²",
+      "planned": 9600,
+      "weight": 20,
+      "done": 42,
+      "live": true
+     }
+    ],
+    "log": [
+     {
+      "body": "Lắp khung thép trục 9 đến 12, siết bu lông trục 6 đến 8.",
+      "photo": "",
+      "trouble": ""
+     },
+     {
+      "body": "Lợp mái khu B, bắn vít diềm mái.",
+      "photo": "",
+      "trouble": ""
+     },
+     {
+      "body": "Đổ nền bê tông ô 5 và 6, xoa mặt.",
+      "photo": "do-be-tong",
+      "trouble": ""
+     }
+    ],
+    "rain": [
+     20
+    ]
+   },
+   {
+    "key": "tan-hoa",
+    "name": "Đường nối khu dân cư Tân Hòa",
+    "kind": "road",
+    "address": "Huyện Hóc Môn, TP.HCM",
+    "client": "Ủy ban nhân dân huyện",
+    "start": 60,
+    "due": 40,
+    "manager": "long",
+    "works": [
+     {
+      "name": "Đào nền, đắp cát",
+      "unit": "m³",
+      "planned": 18500,
+      "weight": 30,
+      "done": 97,
+      "live": true
+     },
+     {
+      "name": "Cống thoát nước",
+      "unit": "m",
+      "planned": 1240,
+      "weight": 25,
+      "done": 81,
+      "live": true
+     },
+     {
+      "name": "Cấp phối đá dăm",
+      "unit": "m³",
+      "planned": 7400,
+      "weight": 25,
+      "done": 46,
+      "live": true
+     },
+     {
+      "name": "Thảm nhựa",
+      "unit": "m²",
+      "planned": 16800,
+      "weight": 20,
+      "done": 0,
+      "live": false
+     }
+    ],
+    "log": [
+     {
+      "body": "Lu lèn cấp phối đá dăm đoạn Km0+300 đến Km0+450.",
+      "photo": "",
+      "trouble": ""
+     },
+     {
+      "body": "Đặt cống tròn D800, đắp cát hai bên.",
+      "photo": "",
+      "trouble": ""
+     },
+     {
+      "body": "Rải cấp phối lớp 1, tưới nước, lu lèn.",
+      "photo": "",
+      "trouble": ""
+     }
+    ],
+    "quiet": true,
+    "rain": [
+     4
+    ]
+   },
+   {
+    "key": "ven-song",
+    "name": "Nhà phố Ven Sông, 12 căn",
+    "kind": "house",
+    "address": "Phường An Khánh, TP.HCM",
+    "client": "Đầu tư Ven Sông",
+    "start": 120,
+    "due": 95,
+    "manager": "nam",
+    "works": [
+     {
+      "name": "Móng",
+      "unit": "m³",
+      "planned": 360,
+      "weight": 20,
+      "done": 100,
+      "live": false
+     },
+     {
+      "name": "Khung bê tông",
+      "unit": "m³",
+      "planned": 820,
+      "weight": 30,
+      "done": 61,
+      "live": true
+     },
+     {
+      "name": "Xây tô",
+      "unit": "m²",
+      "planned": 7800,
+      "weight": 30,
+      "done": 38,
+      "live": true
+     },
+     {
+      "name": "Hoàn thiện",
+      "unit": "m²",
+      "planned": 4300,
+      "weight": 20,
+      "done": 0,
+      "live": false
+     }
+    ],
+    "log": [
+     {
+      "body": "Xây tường tầng 2 căn 5 đến 8.",
+      "photo": "",
+      "trouble": ""
+     },
+     {
+      "body": "Đổ cột tầng 3 căn 1 đến 4.",
+      "photo": "cop-pha",
+      "trouble": ""
+     },
+     {
+      "body": "Tô mặt ngoài căn 1 và 2.",
+      "photo": "",
+      "trouble": ""
+     }
+    ],
+    "rain": [
+     9
+    ]
+   }
+  ],
+  "people": [
+   {
+    "name": "Nguyễn Hữu Phước",
+    "trade": "Chỉ huy trưởng",
+    "site": "song-xanh",
+    "key": "phuoc",
+    "company": "",
+    "user": "chihuy"
+   },
+   {
+    "name": "Lê Thị Thanh Hà",
+    "trade": "Cán bộ an toàn",
+    "site": "song-xanh",
+    "key": "ha",
+    "company": "",
+    "user": "antoan"
+   },
+   {
+    "name": "Đặng Minh Khoa",
+    "trade": "Quản lý thiết bị",
+    "site": "song-xanh",
+    "key": "khoa",
+    "company": "",
+    "user": "thietbi"
+   },
+   {
+    "name": "Vũ Đình Lâm",
+    "trade": "Kỹ thuật hiện trường",
+    "site": "song-xanh",
+    "key": "lam",
+    "company": ""
+   },
+   {
+    "name": "Hồ Văn Sang",
+    "trade": "Lái máy",
+    "site": "song-xanh",
+    "key": "sang",
+    "company": ""
+   },
+   {
+    "name": "Bùi Thanh Tùng",
+    "trade": "Lái máy",
+    "site": "song-xanh",
+    "key": "tung",
+    "company": ""
+   },
+   {
+    "name": "Võ Văn Hậu",
+    "trade": "Thợ sắt",
+    "site": "song-xanh",
+    "key": "",
+    "company": "Tổ đội Minh Phát"
+   },
+   {
+    "name": "Trương Công Lý",
+    "trade": "Thợ sắt",
+    "site": "song-xanh",
+    "key": "",
+    "company": "Tổ đội Minh Phát"
+   },
+   {
+    "name": "Phan Văn Bé",
+    "trade": "Thợ sắt",
+    "site": "song-xanh",
+    "key": "",
+    "company": "Tổ đội Minh Phát"
+   },
+   {
+    "name": "Ngô Văn Thọ",
+    "trade": "Thợ sắt",
+    "site": "song-xanh",
+    "key": "",
+    "company": "Tổ đội Minh Phát"
+   },
+   {
+    "name": "Đỗ Văn Khánh",
+    "trade": "Thợ cốp pha",
+    "site": "song-xanh",
+    "key": "",
+    "company": "Tổ đội Minh Phát"
+   },
+   {
+    "name": "Lý Văn Mẫn",
+    "trade": "Thợ cốp pha",
+    "site": "song-xanh",
+    "key": "",
+    "company": "Tổ đội Minh Phát",
+    "expired": [
+     "safety"
+    ]
+   },
+   {
+    "name": "Huỳnh Tấn Lộc",
+    "trade": "Thợ cốp pha",
+    "site": "song-xanh",
+    "key": "",
+    "company": "Tổ đội Minh Phát",
+    "lack": [
+     "health"
+    ]
+   },
+   {
+    "name": "Cao Văn Đức",
+    "trade": "Thợ nề",
+    "site": "song-xanh",
+    "key": "",
+    "company": ""
+   },
+   {
+    "name": "Tạ Văn Quý",
+    "trade": "Thợ nề",
+    "site": "song-xanh",
+    "key": "",
+    "company": ""
+   },
+   {
+    "name": "Dương Thị Lành",
+    "trade": "Thợ nề",
+    "site": "song-xanh",
+    "key": "",
+    "company": ""
+   },
+   {
+    "name": "Mai Văn Hải",
+    "trade": "Thợ điện nước",
+    "site": "song-xanh",
+    "key": "",
+    "company": "",
+    "away": true
+   },
+   {
+    "name": "Phùng Thanh Bình",
+    "trade": "Chỉ huy trưởng",
+    "site": "an-phu",
+    "key": "binh",
+    "company": ""
+   },
+   {
+    "name": "Lương Gia Huy",
+    "trade": "Kỹ thuật hiện trường",
+    "site": "an-phu",
+    "key": "",
+    "company": ""
+   },
+   {
+    "name": "Phạm Văn Tài",
+    "trade": "Lái máy",
+    "site": "an-phu",
+    "key": "tai",
+    "company": "",
+    "user": "laimay"
+   },
+   {
+    "name": "Nguyễn Văn Chiến",
+    "trade": "Lái máy",
+    "site": "an-phu",
+    "key": "chien",
+    "company": "Cơ giới Thành Lợi"
+   },
+   {
+    "name": "Trần Văn Út",
+    "trade": "Lái máy",
+    "site": "an-phu",
+    "key": "ut",
+    "company": "Cơ giới Thành Lợi",
+    "soon": [
+     "trade"
+    ]
+   },
+   {
+    "name": "Đinh Công Toàn",
+    "trade": "Lái máy",
+    "site": "an-phu",
+    "key": "toan",
+    "company": "Cơ giới Thành Lợi",
+    "lack": [
+     "insurance"
+    ]
+   },
+   {
+    "name": "Lê Văn Phong",
+    "trade": "Thợ hàn",
+    "site": "an-phu",
+    "key": "",
+    "company": ""
+   },
+   {
+    "name": "Nguyễn Tấn Đạt",
+    "trade": "Thợ hàn",
+    "site": "an-phu",
+    "key": "",
+    "company": ""
+   },
+   {
+    "name": "Châu Văn Tí",
+    "trade": "Lao động phổ thông",
+    "site": "an-phu",
+    "key": "",
+    "company": "Tổ đội Hòa Bình An"
+   },
+   {
+    "name": "Thạch Văn Sơn",
+    "trade": "Lao động phổ thông",
+    "site": "an-phu",
+    "key": "",
+    "company": "Tổ đội Hòa Bình An"
+   },
+   {
+    "name": "Kim Văn Hùng",
+    "trade": "Lao động phổ thông",
+    "site": "an-phu",
+    "key": "",
+    "company": "Tổ đội Hòa Bình An",
+    "away": true
+   },
+   {
+    "name": "Danh Văn Phúc",
+    "trade": "Lao động phổ thông",
+    "site": "an-phu",
+    "key": "",
+    "company": "Tổ đội Hòa Bình An",
+    "lack": [
+     "contract",
+     "safety"
+    ],
+    "ago": 2
+   },
+   {
+    "name": "Trịnh Ngọc Sơn",
+    "trade": "Chỉ huy trưởng",
+    "site": "rach-dua",
+    "key": "son",
+    "company": ""
+   },
+   {
+    "name": "Hà Minh Trí",
+    "trade": "Kỹ thuật hiện trường",
+    "site": "rach-dua",
+    "key": "",
+    "company": ""
+   },
+   {
+    "name": "Nguyễn Văn Lực",
+    "trade": "Lái máy",
+    "site": "rach-dua",
+    "key": "luc",
+    "company": ""
+   },
+   {
+    "name": "Lâm Văn Dũng",
+    "trade": "Lái máy",
+    "site": "rach-dua",
+    "key": "dung",
+    "company": ""
+   },
+   {
+    "name": "Tô Văn Kiên",
+    "trade": "Thợ sắt",
+    "site": "rach-dua",
+    "key": "",
+    "company": "Tổ đội Minh Phát"
+   },
+   {
+    "name": "Nguyễn Văn Cảnh",
+    "trade": "Thợ sắt",
+    "site": "rach-dua",
+    "key": "",
+    "company": "Tổ đội Minh Phát"
+   },
+   {
+    "name": "Quách Văn Nam",
+    "trade": "Thợ sắt",
+    "site": "rach-dua",
+    "key": "",
+    "company": "Tổ đội Minh Phát",
+    "soon": [
+     "safety",
+     "health"
+    ]
+   },
+   {
+    "name": "Bành Văn Quyết",
+    "trade": "Thợ hàn",
+    "site": "rach-dua",
+    "key": "",
+    "company": ""
+   },
+   {
+    "name": "Hoàng Tiến Đạt",
+    "trade": "Chỉ huy trưởng",
+    "site": "phu-an",
+    "key": "dat",
+    "company": ""
+   },
+   {
+    "name": "Phan Quốc Bảo",
+    "trade": "Kỹ thuật hiện trường",
+    "site": "phu-an",
+    "key": "",
+    "company": ""
+   },
+   {
+    "name": "Nguyễn Văn Tuấn",
+    "trade": "Lái máy",
+    "site": "phu-an",
+    "key": "tuan",
+    "company": ""
+   },
+   {
+    "name": "Lê Văn Thái",
+    "trade": "Thợ hàn",
+    "site": "phu-an",
+    "key": "",
+    "company": ""
+   },
+   {
+    "name": "Đoàn Văn Vinh",
+    "trade": "Thợ hàn",
+    "site": "phu-an",
+    "key": "",
+    "company": ""
+   },
+   {
+    "name": "Trần Văn Nghĩa",
+    "trade": "Thợ hàn",
+    "site": "phu-an",
+    "key": "",
+    "company": ""
+   },
+   {
+    "name": "Nguyễn Văn Xuân",
+    "trade": "Lao động phổ thông",
+    "site": "phu-an",
+    "key": "",
+    "company": "Tổ đội Hòa Bình An"
+   },
+   {
+    "name": "Lê Văn Cường",
+    "trade": "Lao động phổ thông",
+    "site": "phu-an",
+    "key": "",
+    "company": "Tổ đội Hòa Bình An"
+   },
+   {
+    "name": "Đào Duy Long",
+    "trade": "Chỉ huy trưởng",
+    "site": "tan-hoa",
+    "key": "long",
+    "company": ""
+   },
+   {
+    "name": "Nguyễn Văn Thắng",
+    "trade": "Lái máy",
+    "site": "tan-hoa",
+    "key": "thang",
+    "company": ""
+   },
+   {
+    "name": "Võ Minh Trung",
+    "trade": "Lái máy",
+    "site": "tan-hoa",
+    "key": "trung",
+    "company": ""
+   },
+   {
+    "name": "Lê Văn Bền",
+    "trade": "Lái máy",
+    "site": "tan-hoa",
+    "key": "ben",
+    "company": "Cơ giới Thành Lợi",
+    "expired": [
+     "health"
+    ]
+   },
+   {
+    "name": "Sơn Văn Lợi",
+    "trade": "Lao động phổ thông",
+    "site": "tan-hoa",
+    "key": "",
+    "company": "Tổ đội Hòa Bình An"
+   },
+   {
+    "name": "Trà Văn Minh",
+    "trade": "Lao động phổ thông",
+    "site": "tan-hoa",
+    "key": "",
+    "company": "Tổ đội Hòa Bình An"
+   },
+   {
+    "name": "Huỳnh Văn Tám",
+    "trade": "Lao động phổ thông",
+    "site": "tan-hoa",
+    "key": "",
+    "company": "Tổ đội Hòa Bình An"
+   },
+   {
+    "name": "Từ Hoài Nam",
+    "trade": "Chỉ huy trưởng",
+    "site": "ven-song",
+    "key": "nam",
+    "company": ""
+   },
+   {
+    "name": "Nguyễn Văn Hiền",
+    "trade": "Thợ nề",
+    "site": "ven-song",
+    "key": "",
+    "company": ""
+   },
+   {
+    "name": "Lê Thị Bích",
+    "trade": "Thợ nề",
+    "site": "ven-song",
+    "key": "",
+    "company": ""
+   },
+   {
+    "name": "Phạm Văn Sáu",
+    "trade": "Thợ nề",
+    "site": "ven-song",
+    "key": "",
+    "company": ""
+   },
+   {
+    "name": "Trần Văn Bảy",
+    "trade": "Thợ nề",
+    "site": "ven-song",
+    "key": "",
+    "company": ""
+   },
+   {
+    "name": "Đặng Văn Hòa",
+    "trade": "Thợ cốp pha",
+    "site": "ven-song",
+    "key": "",
+    "company": ""
+   },
+   {
+    "name": "Lê Văn Kiệt",
+    "trade": "Thợ sắt",
+    "site": "",
+    "key": "",
+    "company": "",
+    "ago": 30
+   },
+   {
+    "name": "Ngô Thanh Phong",
+    "trade": "Lái máy",
+    "site": "",
+    "key": "phong",
+    "company": ""
+   }
+  ],
+  "machines": [
+   {
+    "key": "ct1",
+    "name": "Cẩu tháp 1",
+    "kind": "tower",
+    "model": "QTZ 80, tay 55 m",
+    "plate": "",
+    "site": "song-xanh",
+    "hours": 4120,
+    "service_every": 500,
+    "serviced_at": 3860,
+    "crew": [
+     "sang"
+    ]
+   },
+   {
+    "key": "bom1",
+    "name": "Xe bơm bê tông 37 m",
+    "kind": "pump",
+    "model": "Tay với 37 m",
+    "plate": "51D-000.21",
+    "site": "song-xanh",
+    "hours": 2870,
+    "service_every": 250,
+    "serviced_at": 2700,
+    "crew": [
+     "tung"
+    ],
+    "from": "ven-song"
+   },
+   {
+    "key": "phat1",
+    "name": "Máy phát 250 kVA",
+    "kind": "generator",
+    "model": "250 kVA",
+    "plate": "",
+    "site": "song-xanh",
+    "hours": 1935,
+    "service_every": 250,
+    "serviced_at": 1700,
+    "crew": [],
+    "soon": [
+     "inspection"
+    ]
+   },
+   {
+    "key": "dao1",
+    "name": "Máy đào 1",
+    "kind": "excavator",
+    "model": "Gầu 0,9 m³",
+    "plate": "61XA-0014",
+    "site": "an-phu",
+    "hours": 7412,
+    "service_every": 250,
+    "serviced_at": 7250,
+    "crew": [
+     "tai",
+     "chien"
+    ]
+   },
+   {
+    "key": "dao2",
+    "name": "Máy đào 2",
+    "kind": "excavator",
+    "model": "Gầu 1,2 m³",
+    "plate": "61XA-0027",
+    "site": "an-phu",
+    "hours": 5230,
+    "service_every": 250,
+    "serviced_at": 4975,
+    "crew": [
+     "ut"
+    ],
+    "owner": "Cơ giới Thành Lợi",
+    "rent": 5
+   },
+   {
+    "key": "gau1",
+    "name": "Máy đào tường vây",
+    "kind": "grab",
+    "model": "Gầu ngoạm 800 mm",
+    "plate": "50XA-0032",
+    "site": "an-phu",
+    "hours": 9120,
+    "service_every": 500,
+    "serviced_at": 8890,
+    "crew": [
+     "toan"
+    ],
+    "owner": "Nền móng Đại Phong",
+    "rent": 33
+   },
+   {
+    "key": "ben1",
+    "name": "Xe ben 1",
+    "kind": "dump",
+    "model": "Thùng 14 m³",
+    "plate": "51D-000.45",
+    "site": "an-phu",
+    "hours": 3310,
+    "service_every": 300,
+    "serviced_at": 3120,
+    "crew": [
+     "chien"
+    ]
+   },
+   {
+    "key": "ben2",
+    "name": "Xe ben 2",
+    "kind": "dump",
+    "model": "Thùng 14 m³",
+    "plate": "51D-000.46",
+    "site": "an-phu",
+    "hours": 3480,
+    "service_every": 300,
+    "serviced_at": 3350,
+    "crew": [
+     "ut"
+    ],
+    "skip": true
+   },
+   {
+    "key": "khoan1",
+    "name": "Máy khoan cọc nhồi",
+    "kind": "drill",
+    "model": "Mô men 250 kNm",
+    "plate": "50XA-0018",
+    "site": "rach-dua",
+    "hours": 6240,
+    "service_every": 500,
+    "serviced_at": 5980,
+    "crew": [
+     "luc"
+    ],
+    "from": "song-xanh"
+   },
+   {
+    "key": "cau1",
+    "name": "Cẩu xích 80 tấn",
+    "kind": "crawler",
+    "model": "80 tấn",
+    "plate": "50XA-0009",
+    "site": "rach-dua",
+    "hours": 8015,
+    "service_every": 500,
+    "serviced_at": 7700,
+    "crew": [
+     "dung"
+    ],
+    "expired": [
+     "inspection"
+    ]
+   },
+   {
+    "key": "bon1",
+    "name": "Xe trộn bê tông",
+    "kind": "mixer",
+    "model": "Bồn 9 m³",
+    "plate": "51D-000.63",
+    "site": "phu-an",
+    "hours": 2210,
+    "service_every": 300,
+    "serviced_at": 2050,
+    "crew": [
+     "tuan"
+    ]
+   },
+   {
+    "key": "cau2",
+    "name": "Cẩu xích 50 tấn",
+    "kind": "crawler",
+    "model": "50 tấn",
+    "plate": "50XA-0011",
+    "site": "phu-an",
+    "hours": 4100,
+    "service_every": 500,
+    "serviced_at": 3800,
+    "crew": [
+     "tuan"
+    ],
+    "owner": "Cẩu lắp Tân Thuận",
+    "rent": 20
+   },
+   {
+    "key": "lu1",
+    "name": "Xe lu rung 1",
+    "kind": "roller",
+    "model": "14 tấn",
+    "plate": "61XA-0040",
+    "site": "tan-hoa",
+    "hours": 3890,
+    "service_every": 250,
+    "serviced_at": 3700,
+    "crew": [
+     "thang"
+    ],
+    "skip": true
+   },
+   {
+    "key": "ui1",
+    "name": "Máy ủi",
+    "kind": "dozer",
+    "model": "Lưỡi 3,4 m",
+    "plate": "61XA-0041",
+    "site": "tan-hoa",
+    "hours": 6650,
+    "service_every": 250,
+    "serviced_at": 6420,
+    "crew": [
+     "trung"
+    ],
+    "skip": true
+   },
+   {
+    "key": "xuc1",
+    "name": "Máy xúc lật",
+    "kind": "loader",
+    "model": "Gầu 3 m³",
+    "plate": "61XA-0044",
+    "site": "tan-hoa",
+    "hours": 5105,
+    "service_every": 250,
+    "serviced_at": 4960,
+    "crew": [
+     "ben"
+    ],
+    "skip": true
+   },
+   {
+    "key": "phat2",
+    "name": "Máy phát 100 kVA",
+    "kind": "generator",
+    "model": "100 kVA",
+    "plate": "",
+    "site": "ven-song",
+    "hours": 980,
+    "service_every": 250,
+    "serviced_at": 820,
+    "crew": []
+   },
+   {
+    "key": "dao3",
+    "name": "Máy đào 3",
+    "kind": "excavator",
+    "model": "Gầu 0,5 m³",
+    "plate": "61XA-0052",
+    "site": "",
+    "hours": 8820,
+    "service_every": 250,
+    "serviced_at": 8700,
+    "crew": []
+   },
+   {
+    "key": "lu2",
+    "name": "Xe lu rung 2",
+    "kind": "roller",
+    "model": "10 tấn",
+    "plate": "61XA-0053",
+    "site": "",
+    "hours": 2400,
+    "service_every": 250,
+    "serviced_at": 2300,
+    "crew": []
+   }
+  ],
+  "breakdowns": [
+   {
+    "machine": "dao1",
+    "hours": 5,
+    "problem": "Rò dầu ống thủy lực tay gầu, cần yếu dần",
+    "stopped": true,
+    "reported_by": "Phạm Văn Tài",
+    "state": "waiting",
+    "photo": "ro-dau"
+   },
+   {
+    "machine": "ui1",
+    "hours": 74,
+    "due": -1,
+    "problem": "Đứt xích bên trái khi lên dốc",
+    "stopped": true,
+    "reported_by": "Võ Minh Trung",
+    "state": "repairing",
+    "cause": "Mòn chốt xích, gãy hai mắt",
+    "method": "workshop",
+    "vendor": "Xưởng cơ khí Hiệp Thành",
+    "estimate": 38000000,
+    "progress": 50
+   },
+   {
+    "machine": "bon1",
+    "hours": 28,
+    "due": 2,
+    "problem": "Bồn quay chậm, có tiếng kêu",
+    "stopped": false,
+    "reported_by": "Nguyễn Văn Tuấn",
+    "state": "repairing",
+    "cause": "Thiếu dầu hộp giảm tốc",
+    "method": "own",
+    "estimate": 4500000,
+    "progress": 25
+   },
+   {
+    "machine": "ct1",
+    "hours": 300,
+    "took": 20,
+    "due": -10,
+    "problem": "Phanh nâng ăn trễ",
+    "stopped": true,
+    "reported_by": "Hồ Văn Sang",
+    "state": "done",
+    "cause": "Mòn má phanh",
+    "method": "mechanic",
+    "vendor": "Thợ điện máy Út Nhỏ",
+    "estimate": 6000000,
+    "cost": 5400000,
+    "result": "Thay má phanh, thử tải đạt"
+   },
+   {
+    "machine": "gau1",
+    "hours": 420,
+    "took": 31,
+    "due": -15,
+    "problem": "Tuột cáp nâng gầu",
+    "stopped": true,
+    "reported_by": "Đinh Công Toàn",
+    "state": "done",
+    "cause": "Cáp mòn quá giới hạn",
+    "method": "workshop",
+    "vendor": "Nền móng Đại Phong",
+    "estimate": 22000000,
+    "cost": 24500000,
+    "result": "Thay cáp mới"
+   },
+   {
+    "machine": "lu1",
+    "hours": 560,
+    "took": 6,
+    "due": -22,
+    "problem": "Không rung",
+    "stopped": false,
+    "reported_by": "Nguyễn Văn Thắng",
+    "state": "done",
+    "cause": "Đứt dây van rung",
+    "method": "own",
+    "estimate": 500000,
+    "cost": 350000,
+    "result": "Nối lại dây, bọc chống nước"
+   }
+  ],
+  "findings": [
+   {
+    "site": "song-xanh",
+    "hours": 2.5,
+    "kind": "Ngã cao",
+    "place": "Tầng 13, mép sàn trục D",
+    "what": "Mép sàn chưa có lan can, thợ đi sát mép",
+    "state": "new",
+    "before": "mep-san",
+    "after": "",
+    "assignee": "",
+    "due": 0,
+    "danger": true,
+    "by_link": true,
+    "reporter": "Thợ sắt tổ Minh Phát"
+   },
+   {
+    "site": "an-phu",
+    "hours": 7,
+    "kind": "Điện",
+    "place": "Lối xuống hố đào phía tây",
+    "what": "Dây điện máy hàn nằm trong vũng nước",
+    "state": "new",
+    "before": "day-dien",
+    "after": "",
+    "assignee": "",
+    "due": 0,
+    "by_link": true
+   },
+   {
+    "site": "rach-dua",
+    "hours": 52,
+    "kind": "Cháy nổ",
+    "place": "Cạnh kho tạm",
+    "what": "Hai bình khí để không, chưa buộc giữ",
+    "state": "fixing",
+    "before": "binh-khi",
+    "after": "",
+    "assignee": "Bành Văn Quyết",
+    "due": -1,
+    "reporter": "Hà Minh Trí",
+    "answer": "Làm giá đỡ và xích giữ bình"
+   },
+   {
+    "site": "an-phu",
+    "hours": 26,
+    "kind": "Máy, thiết bị",
+    "place": "Khu đào phía đông",
+    "what": "Vết dầu loang dưới máy đào",
+    "state": "fixing",
+    "before": "ro-dau",
+    "after": "",
+    "assignee": "tai",
+    "due": 1,
+    "reporter": "Lương Gia Huy",
+    "answer": "Rải cát thấm dầu, kiểm tra ống thủy lực"
+   },
+   {
+    "site": "song-xanh",
+    "hours": 30,
+    "kind": "Vật rơi",
+    "place": "Sàn tầng 12, khu B",
+    "what": "Đầu thép chờ chưa bịt",
+    "state": "fixed",
+    "before": "thep-cho",
+    "after": "thep-bit",
+    "assignee": "lam",
+    "due": 0,
+    "reporter": "Lê Thị Thanh Hà",
+    "fix": "Đã bịt mũ cam toàn bộ thép chờ khu B"
+   },
+   {
+    "site": "ven-song",
+    "hours": 20,
+    "kind": "Ngã cao",
+    "place": "Mặt sau căn 6",
+    "what": "Sàn giàn giáo thiếu ván",
+    "state": "fixing",
+    "before": "gian-giao",
+    "after": "",
+    "assignee": "nam",
+    "due": 2,
+    "reporter": "Lê Thị Bích"
+   },
+   {
+    "site": "song-xanh",
+    "hours": 190,
+    "kind": "Ngã cao",
+    "place": "Tầng 12, mép sàn trục A",
+    "what": "Mép sàn chưa có lan can",
+    "state": "closed",
+    "before": "mep-san",
+    "after": "lan-can",
+    "assignee": "lam",
+    "due": -6,
+    "reporter": "Vũ Đình Lâm",
+    "fix": "Lắp lan can và lưới dọc trục A",
+    "closed_by": "Lê Thị Thanh Hà"
+   },
+   {
+    "site": "phu-an",
+    "hours": 260,
+    "kind": "Thiếu đồ bảo hộ",
+    "place": "Khu lắp khung thép",
+    "what": "Hai thợ không móc dây an toàn",
+    "state": "closed",
+    "before": "",
+    "after": "",
+    "assignee": "dat",
+    "due": -9,
+    "reporter": "Phan Quốc Bảo",
+    "fix": "Nhắc nhở, ký cam kết, phát thêm dây",
+    "closed_by": "Lê Thị Thanh Hà"
+   },
+   {
+    "site": "tan-hoa",
+    "hours": 330,
+    "kind": "Hố đào",
+    "place": "Km0+280",
+    "what": "Hố cống chưa có rào chắn",
+    "state": "closed",
+    "before": "",
+    "after": "",
+    "assignee": "long",
+    "due": -12,
+    "by_link": true,
+    "reporter": "Người dân",
+    "fix": "Đặt rào và đèn cảnh báo ban đêm",
+    "closed_by": "Lê Thị Thanh Hà"
+   },
+   {
+    "site": "rach-dua",
+    "hours": 410,
+    "kind": "Khác",
+    "place": "Lán trại",
+    "what": "Xin thêm quạt cho lán",
+    "state": "refused",
+    "before": "",
+    "after": "",
+    "assignee": "",
+    "due": 0,
+    "by_link": true,
+    "answer": "Không phải mối nguy an toàn, đã chuyển hành chính.",
+    "closed_by": "Lê Thị Thanh Hà"
+   }
+  ],
+  "lost": {
+   "person": "Lê Văn Thái",
+   "ago": 27,
+   "hours": 3
+  }
+ }
+}
