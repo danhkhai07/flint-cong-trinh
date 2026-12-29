@@ -11,18 +11,19 @@ import '../../kit/css/list.css';
 import '../../kit/css/forms.css';
 import '../../kit/css/top.css';
 import '../../kit/css/motion.css';
-import { appConfig, logout } from '../../domains/access/api';
+import { appConfig, logout, saveSettings } from '../../domains/access/api';
 import { Gatekeeper, Login, PasswordForm, Setup } from '../../domains/access/Access';
 import { Icon } from '../../kit/icons';
-import { setLayout, topMenu } from '../../kit/layout';
+import { layoutNow, setLayout, topMenu, WORDS, type Layout } from '../../kit/layout';
 import { Page } from '../../kit/motion';
 import { Menu, Section, useToast, type MenuLink, type PageProps } from '../../kit/ui';
 import { hooks, message, read } from '../../shared/api';
 import { setFormats } from '../../shared/format';
-import { Link, Redirect, useLocation } from '../../shared/router';
-import { can, demoRole, setDemoRole, setMe } from '../../shared/session';
-import { asset } from '../../shared/site';
+import { Link, Redirect, replaceUrl, useLocation } from '../../shared/router';
+import { can, demoLayout, demoRole, setDemoLayout, setDemoRole, setMe } from '../../shared/session';
+import { asset, BASE } from '../../shared/site';
 import type { App } from '../../shared/types.gen';
+import LayoutPile, { usePhone, type Pile } from './LayoutPile';
 import type { DockProps } from './PhoneDock';
 import TopMenu from './TopMenu';
 import type { MenuSection, RouteProps } from './sections';
@@ -41,6 +42,8 @@ export interface Product {
   Phone?: ComponentType<DockProps & { config: App }>;
   /** A count beside a section. */
   Mark?: ComponentType<{ section: MenuSection }>;
+  /** The pictures to pick a layout from, at the top right of every page. */
+  pile?: Pile;
   /** What stands around every page, such as panels that open from anywhere. */
   Around?: ComponentType<PageProps & { path: string; loc: string; children: ReactNode }>;
 }
@@ -52,7 +55,13 @@ const Bare = ({ children }: { children: ReactNode }) => children;
 
 // What the rest of the app reads while drawing: formats, the menu's place and what this person may do.
 function apply(config: App) {
-  setFormats(config); setLayout(config); setMe(config.user);
+  let { layout } = config;
+  if (config.auth.mode === 'demo') { // a visitor picks a layout for themselves, also with ?bo-cuc= in a link
+    const asked = new URLSearchParams(window.location.search); const word = asked.get('bo-cuc'); const named = WORDS[word ?? ''];
+    if (word !== null) { if (named) setDemoLayout(named); asked.delete('bo-cuc'); replaceUrl(window.location.pathname.slice(BASE.length) + (asked.size ? '?' + asked : '')); }
+    layout = demoLayout() || layout;
+  }
+  setFormats(config); setLayout({ layout }); setMe(config.user);
   document.documentElement.style.setProperty('--accent', config.brand.accent);
   document.title = config.brand.name;
 }
@@ -65,7 +74,7 @@ function Person({ config, onSignOut, onPassword, visitors }: { config: App; visi
 }
 
 export default function AppShell({ first: opened, product }: { first: App; product: Product }) {
-  const { Around = Bare, Primary, Phone, Mark } = product;
+  const { Around = Bare, Primary, Phone, Mark, pile } = product; const phone = usePhone();
   const [config, setConfig] = useState(() => { apply(opened); return opened; });
   const [error, setError] = useState('');
   const [menu, setMenu] = useState(false); const [password, setPassword] = useState(false);
@@ -77,6 +86,12 @@ export default function AppShell({ first: opened, product }: { first: App; produ
   useEffect(() => setMenu(false), [loc]);
   if (error) return <p className="empty">{error}</p>;
   if (!config.auth.signedIn) return config.auth.mode === 'host' ? <p className="empty">Đăng nhập ở trang chính rồi mở lại trang này.</p> : config.auth.setup ? <Setup config={config} onDone={() => void load()} /> : <Login config={config} onDone={() => void load()} />;
+  // A visitor of the demo picks a layout for themselves. In a shop it is a setting like any other: only for people who may change those, and for everybody at once.
+  const visitor = config.auth.mode === 'demo'; const draw = (next: App) => { apply(next); setConfig(next); };
+  function look(id: Layout) {
+    if (visitor) { setDemoLayout(id); draw({ ...config }); return; }
+    draw({ ...config, layout: id }); saveSettings({ layout: id }).catch((e: unknown) => { if (layoutNow() === id) draw(config); toast(message(e), 'error'); });
+  }
   const within = (to: string) => to === '/' ? path === '/' : path === to || path.startsWith(to + '/');
   const menuItems = openTo(product.sections(config)); const section = menuItems.find((x) => x.links.some(([to]) => within(to)));
   const first = menuItems[0]?.links[0]?.[0]; if (!section && first && path === '/') return <Redirect to={first} />;
@@ -93,8 +108,9 @@ export default function AppShell({ first: opened, product }: { first: App; produ
       <div className="me">{me}</div>
     </nav>
     {menu && <div className="scrim" onClick={() => setMenu(false)} />}
-    <main className="content"><Page key={path} path={path}>
-      <Section.Provider value={section && { ...section, path }}>{section || !first ? product.route(path, { config, toast, reloadConfig: load }) ?? <p className="empty">Không tìm thấy trang. <Link to="/">Về tổng quan</Link></p> : <p className="empty">Bạn không có quyền xem trang này.</p>}</Section.Provider></Page></main>
+    <main className="content">{pile && !phone && (visitor || can('settings')) && <LayoutPile pile={pile} now={layoutNow()} onPick={(id) => look(id as Layout)} about={visitor ? undefined : 'Đổi cho cả công ty'} />}
+      <Page key={path} path={path}>
+      <Section.Provider value={section && { ...section, path }}>{section || !first ? product.route(path, { config: visitor ? { ...config, layout: layoutNow() } : config, toast, reloadConfig: load }) ?? <p className="empty">Không tìm thấy trang. <Link to="/">Về tổng quan</Link></p> : <p className="empty">Bạn không có quyền xem trang này.</p>}</Section.Provider></Page></main>
     {Phone && <Phone config={config} sections={menuItems} loc={loc} within={within} me={me} Mark={Mark} />}
     {toastEl}{password && <PasswordForm toast={toast} onClose={() => setPassword(false)} />}<Gatekeeper config={config} />
   </div></Around>;

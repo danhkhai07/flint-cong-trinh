@@ -2,6 +2,7 @@ import { useMemo, useState, type ComponentType, type ReactNode } from 'react';
 import '@fontsource/barlow-condensed/600.css';
 import '@fontsource/barlow-condensed/700.css';
 import AppShell, { type Product } from '../common/AppShell';
+import { twoLooks } from '../common/twoLooks';
 import PhoneDock, { type DockAction } from '../common/PhoneDock';
 import type { MenuSection, RouteProps } from '../common/sections';
 import './look.css';
@@ -58,6 +59,7 @@ function Broken({ toast, onClose }: PageProps & { onClose: () => void }) {
 }
 
 const congTrinh: Product = {
+  pile: twoLooks(import.meta.glob<string>('./bo-cuc/*.webp', { eager: true, query: '?url&no-inline', import: 'default' })),
   sections, order: ['today', 'crane', 'helmet', 'shield', 'digger', 'wrench', 'note', 'users', 'chart'], visitors: () => ['owner', 'manager', 'safety', 'machine', 'operator'],
   route(path, props) { const Page = PAGES[path]; return Page ? <Page {...props} /> : null; },
   Primary({ className }) { const { hazard } = useAnywhere(); return <button type="button" className={className} onClick={() => hazard()}><Icon name="camera" size={19} />Báo mối nguy</button>; },

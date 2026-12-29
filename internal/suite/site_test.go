@@ -61,6 +61,13 @@ func TestPeopleAndSites(t *testing.T) {
 	s.no(400, "đã hoàn thành", "chihuy", "POST", "/api/site/moves", M{"person_ids": L{an}, "site_id": b})
 }
 
+func TestMenuPlace(t *testing.T) {
+	s := building(t)
+	s.ok("chu", "PUT", "/api/settings", M{"layout": "top"})
+	s.no(400, "", "chu", "PUT", "/api/settings", M{"layout": "grid"})
+	s.no(403, "", "chihuy", "PUT", "/api/settings", M{"layout": "side"})
+}
+
 func TestDayOfWork(t *testing.T) {
 	s := building(t)
 	a := s.made("chihuy", "sites", M{"name": "Nhà A", "kind": "tower", "start_day": s.in(-50), "due_day": s.in(50)})

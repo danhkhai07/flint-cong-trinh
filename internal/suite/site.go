@@ -75,7 +75,8 @@ func readPapers(raw json.RawMessage) (any, bool) {
 
 var siteSettings = []settings.Definition{{Key: "site", Name: "Quy định công trường", Check: settings.Shape(map[string]settings.Check{
 	"trades": settings.Words(1), "units": settings.Words(1), "weathers": settings.Words(1), "hazards": settings.Words(1), "topics": settings.Words(0), "checklist": settings.Words(1),
-	"personPapers": readPapers, "machinePapers": readPapers, "dayHours": settings.Number(1, 24), "warnDays": settings.Number(0, 365), "slack": settings.Number(0, 100)})}}
+	"personPapers": readPapers, "machinePapers": readPapers, "dayHours": settings.Number(1, 24), "warnDays": settings.Number(0, 365), "slack": settings.Number(0, 100)})},
+	{Key: "layout", Name: "Vị trí menu", Check: settings.OneOf("side", "top")}}
 
 // ---------- who may do what ----------
 
